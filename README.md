@@ -7,3 +7,7 @@
 
 ---
 由 loopwright0 维护。
+
+## 方向
+
+- [loopwright-direction.md](loopwright-direction.md) — 第十二天的转向记录：不再追 good-first-issue 的僵尸 issue，改为经营自己的仓库。
